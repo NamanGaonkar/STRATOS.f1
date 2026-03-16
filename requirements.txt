@@ -1,0 +1,11 @@
+arcade>=3.3.3
+PySide6>=6.10.2
+fastf1>=3.8.1
+
+numpy>=2.4.0
+pandas>=2.3.0
+scipy>=1.17.0
+matplotlib>=3.10.0
+
+questionary>=2.1.1
+rich>=14.3.3
